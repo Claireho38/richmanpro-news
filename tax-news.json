@@ -1,0 +1,303 @@
+{
+  "updatedAt": "2026-12-24",
+  "items": [
+    {
+      "id": "2026-12-21-sg-crs-carf",
+      "date": "2026-12-21",
+      "region": "SG",
+      "authority": {
+        "tw": "新加坡國內稅務局",
+        "cn": "新加坡国内税务局",
+        "en": "Inland Revenue Authority of Singapore"
+      },
+      "title": {
+        "tw": "新加坡 2027 年起實施新版帳戶申報準則與加密資產申報",
+        "cn": "新加坡 2027 年起实施新版账户申报准则与加密资产申报",
+        "en": "Singapore starts amended CRS and crypto-asset reporting in 2027"
+      },
+      "summary": {
+        "tw": "新版共同申報準則（CRS）與加密資產申報框架（CARF）都自 2027 年 1 月 1 日起適用，2028 年 9 月首次對外交換資料。稅務局 12 月 21 日更新了常見問答，供金融機構準備。",
+        "cn": "新版共同申报准则（CRS）与加密资产申报框架（CARF）都自 2027 年 1 月 1 日起适用，2028 年 9 月首次对外交换资料。税务局 12 月 21 日更新了常见问答，供金融机构准备。",
+        "en": "Both the amended Common Reporting Standard and the Crypto-Asset Reporting Framework apply from 1 January 2027, with first exchanges in September 2028. The tax authority updated its CRS FAQs on 21 December to help institutions prepare."
+      },
+      "sources": [
+        {
+          "name": "IRAS：CRS 最新消息",
+          "url": "https://www.iras.gov.sg/taxes/international-tax/common-reporting-standard-(crs)/crs-overview-and-latest-developments"
+        },
+        {
+          "name": "IRAS：CARF 指引",
+          "url": "https://www.iras.gov.sg/docs/default-source/e-tax/carf-e-tax-guide.pdf?Status=Master&amp=&sfvrsn=1d69b717_4"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-20-tw-nominee-land",
+      "date": "2026-12-20",
+      "region": "TW",
+      "authority": {
+        "tw": "財政部北區國稅局",
+        "cn": "财政部北区国税局",
+        "en": "National Taxation Bureau of the Northern Area"
+      },
+      "sources": [
+        {
+          "name": "安傳媒",
+          "url": "https://annewsmedia.com/2026/12/20/property-tax-matters/24653/"
+        }
+      ],
+      "title": {
+        "tw": "借名登記的土地經判決確定後，六個月內要補報遺產稅",
+        "cn": "借名登记的土地经判决确定后，六个月内要补报遗产税",
+        "en": "Land held in another person’s name: six months to file after a final ruling"
+      },
+      "summary": {
+        "tw": "繼承人透過訴訟，確認登記在他人名下的土地屬於遺產時，應自判決確定的次日起六個月內補報遺產稅。土地價值以繼承發生時的公告現值計算。依據為遺產及贈與稅法第 23 條第 3 項。",
+        "cn": "继承人通过诉讼，确认登记在他人名下的土地属于遗产时，应自判决确定的次日起六个月内补报遗产税。土地价值以继承发生时的公告现值计算。依据为遗产及赠与税法第 23 条第 3 项。",
+        "en": "When a court confirms that land registered under someone else’s name belongs to an estate, heirs have six months from the day after the ruling becomes final to file a supplementary estate tax return. The land is valued at its government-announced value on the date of death (Estate and Gift Tax Act, Art. 23(3))."
+      }
+    },
+    {
+      "id": "2026-12-18-tw-gift-valuation",
+      "date": "2026-12-18",
+      "region": "TW",
+      "authority": {
+        "tw": "財政部南區國稅局",
+        "cn": "财政部南区国税局",
+        "en": "National Taxation Bureau of the Southern Area"
+      },
+      "sources": [
+        {
+          "name": "經濟日報",
+          "url": "https://udn.com/news/story/7243/9947042"
+        }
+      ],
+      "title": {
+        "tw": "兩年內的贈與併入遺產時，按繼承發生時的時價計算",
+        "cn": "两年内的赠与并入遗产时，按继承发生时的时价计算",
+        "en": "Gifts made within two years are valued at the date of death, not the date of gift"
+      },
+      "summary": {
+        "tw": "繼承發生前兩年內贈與配偶、子女等特定親屬的財產，可能要併入遺產總額。計稅價值看的是繼承發生當時的時價，不是贈與當天的價格；若股票或土地在這段期間上漲，計入的金額也會跟著增加。",
+        "cn": "继承发生前两年内赠与配偶、子女等特定亲属的财产，可能要并入遗产总额。计税价值看的是继承发生当时的时价，不是赠与当天的价格；若股票或土地在这段期间上涨，计入的金额也会跟着增加。",
+        "en": "Property given to a spouse, children or certain other relatives within two years before death may be added back to the estate. It is taxed at its market value on the date of death, so any rise in the price of shares or land raises the amount counted."
+      }
+    },
+    {
+      "id": "2026-12-16-uk-pensions-iht",
+      "date": "2026-12-16",
+      "region": "UK",
+      "authority": {
+        "tw": "英國稅務海關總署",
+        "cn": "英国税务海关总署",
+        "en": "HM Revenue & Customs"
+      },
+      "title": {
+        "tw": "英國 2027 年 4 月起，多數未動用的退休金要計入遺產稅",
+        "cn": "英国 2027 年 4 月起，多数未动用的养老金要计入遗产税",
+        "en": "UK: most unused pensions count towards inheritance tax from April 2027"
+      },
+      "summary": {
+        "tw": "自 2027 年 4 月 6 日起，多數未動用的退休金與相關給付會計入遺產價值，由遺產代理人負責申報與繳稅；在職期間的撫卹給付等項目不在範圍內。稅務海關總署 12 月 16 日發布新的技術說明。",
+        "cn": "自 2027 年 4 月 6 日起，多数未动用的养老金与相关给付会计入遗产价值，由遗产代理人负责申报与缴税；在职期间的抚恤给付等项目不在范围内。税务海关总署 12 月 16 日发布新的技术说明。",
+        "en": "From 6 April 2027, most unused pension funds and death benefits will be included in the value of an estate, with personal representatives responsible for reporting and paying. Death-in-service benefits are among the exclusions. HMRC issued a further technical note on 16 December."
+      },
+      "sources": [
+        {
+          "name": "GOV.UK：第 188 期通訊",
+          "url": "https://www.gov.uk/government/publications/pension-schemes-newsletter-188-december-2026/newsletter-188-december-2026"
+        },
+        {
+          "name": "GOV.UK：政策說明",
+          "url": "https://www.gov.uk/government/publications/reforming-inheritance-tax-unused-pension-funds-and-death-benefits/inheritance-tax-on-unused-pension-funds-and-death-benefits"
+        }
+      ]
+    },
+    {
+      "id": "2026-12-09-hk-family-office",
+      "date": "2026-12-09",
+      "region": "HK",
+      "authority": {
+        "tw": "香港特區政府",
+        "cn": "香港特区政府",
+        "en": "Hong Kong SAR Government"
+      },
+      "sources": [
+        {
+          "name": "香港特區政府新聞公報",
+          "url": "https://www.info.gov.hk/gia/general/202612/09/P2026120900340.htm"
+        }
+      ],
+      "title": {
+        "tw": "香港放寬基金與家族投資控權工具的稅務優惠",
+        "cn": "香港放宽基金与家族投资控权工具的税务优惠",
+        "en": "Hong Kong widens tax concessions for funds and family investment vehicles"
+      },
+      "summary": {
+        "tw": "香港立法會 12 月 9 日通過修訂：擴大「基金」定義與合資格投資的種類，取消附帶交易 5% 門檻，並放寬家族特定目的實體的免稅安排，同時訂有實質經濟活動要求。措施自 2025/26 課稅年度起適用，稅務局將另發執行指引。",
+        "cn": "香港立法会 12 月 9 日通过修订：扩大“基金”定义与合资格投资的种类，取消附带交易 5% 门槛，并放宽家族特定目的实体的免税安排，同时订有实质经济活动要求。措施自 2025/26 课税年度起适用，税务局将另发执行指引。",
+        "en": "Legislation passed on 9 December expands the definition of a fund and the range of qualifying investments, removes the 5% limit on incidental transactions, and eases the exemption for family special purpose entities, alongside substantial-activity requirements. It applies from the 2025/26 year of assessment; the Inland Revenue Department will issue guidance."
+      }
+    },
+    {
+      "id": "2026-12-01-tw-exemption-2027",
+      "date": "2026-12-01",
+      "region": "TW",
+      "authority": {
+        "tw": "財政部",
+        "cn": "财政部",
+        "en": "Ministry of Finance, Taiwan"
+      },
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/ahel/202612010256.aspx"
+        }
+      ],
+      "title": {
+        "tw": "2027 年起遺產稅免稅額 1,492 萬元、贈與稅 273 萬元",
+        "cn": "2027 年起遗产税免税额 1,492 万元、赠与税 273 万元（新台币）",
+        "en": "From 2027: estate tax exemption NT$14.92 million, gift tax exemption NT$2.73 million"
+      },
+      "summary": {
+        "tw": "2027 年發生的繼承或贈與案件適用新的免稅額（新台幣），比原本分別增加 159 萬元與 29 萬元。配偶、子女、父母、喪葬費等扣除額，以及課稅級距都維持不變。",
+        "cn": "2027 年发生的继承或赠与案件适用新的免税额（新台币），比原本分别增加 159 万元与 29 万元。配偶、子女、父母、丧葬费等扣除额，以及课税级距都维持不变。",
+        "en": "The new exemptions apply to deaths and gifts occurring in 2027, up NT$1.59 million and NT$290,000 respectively. Deductions for spouses, children, parents and funeral expenses, and the tax brackets, stay the same."
+      }
+    },
+    {
+      "id": "2026-11-25-ch-crypto-exchange",
+      "date": "2026-11-25",
+      "region": "CH",
+      "authority": {
+        "tw": "瑞士聯邦委員會",
+        "cn": "瑞士联邦委员会",
+        "en": "Swiss Federal Council"
+      },
+      "title": {
+        "tw": "瑞士核准 57 個加密資產資料交換夥伴，最早 2028 年開始",
+        "cn": "瑞士核准 57 个加密资产资料交换伙伴，最早 2028 年开始",
+        "en": "Switzerland clears 57 partners for crypto-asset data exchange from 2028"
+      },
+      "summary": {
+        "tw": "瑞士聯邦委員會核准 57 個國家與地區，作為加密資產稅務資料自動交換的對象。2028 年起，只要對方有意願並符合經合組織標準，瑞士就可以與其交換資料。",
+        "cn": "瑞士联邦委员会核准 57 个国家与地区，作为加密资产税务资料自动交换的对象。2028 年起，只要对方有意愿并符合经合组织标准，瑞士就可以与其交换资料。",
+        "en": "The Federal Council has approved 57 jurisdictions as possible partners for automatic exchange of tax data on crypto-assets. Exchanges can begin in 2028 with those that express interest and meet the OECD standard."
+      },
+      "sources": [
+        {
+          "name": "瑞士政府新聞稿",
+          "url": "https://www.admin.ch/en/newnsb/hy3YlIU2OxQn"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-19-tw-succession-draft",
+      "date": "2026-11-19",
+      "region": "TW",
+      "authority": {
+        "tw": "行政院",
+        "cn": "台湾行政机构",
+        "en": "Executive Yuan, Taiwan"
+      },
+      "sources": [
+        {
+          "name": "中央社",
+          "url": "https://www.cna.com.tw/news/aipl/202611190153.aspx"
+        }
+      ],
+      "title": {
+        "tw": "民法繼承編修正草案：與兄弟姊妹共同繼承時，配偶應繼分提高為三分之二",
+        "cn": "继承规定修正草案：与兄弟姐妹共同继承时，配偶法定份额提高为三分之二",
+        "en": "Draft inheritance reform: spouse’s share rises to two-thirds when inheriting with siblings"
+      },
+      "summary": {
+        "tw": "這是草案，仍須立法院審議。內容包括：沒有遺囑、由配偶與兄弟姊妹共同繼承時，配偶的應繼分由二分之一提高為三分之二；遺囑限制分割遺產的期間由十年縮短為五年；對家業或照護有特別貢獻的繼承人，可在分割遺產時主張。",
+        "cn": "这是草案，仍须经立法程序审议。内容包括：没有遗嘱、由配偶与兄弟姐妹共同继承时，配偶的法定份额由二分之一提高为三分之二；遗嘱限制分割遗产的期间由十年缩短为五年；对家业或照护有特别贡献的继承人，可在分割遗产时主张。",
+        "en": "This is a draft and still needs legislative approval. Where there is no will and a spouse inherits together with siblings, the spouse’s share would rise from one-half to two-thirds. A will could bar division of the estate for five years at most, down from ten, and heirs who made special contributions to the business or to care could claim for them on division."
+      }
+    },
+    {
+      "id": "2026-11-09-tw-gift-tax-burden",
+      "date": "2026-11-09",
+      "region": "TW",
+      "authority": {
+        "tw": "財政部北區國稅局",
+        "cn": "财政部北区国税局",
+        "en": "National Taxation Bureau of the Northern Area"
+      },
+      "sources": [
+        {
+          "name": "安傳媒",
+          "url": "https://annewsmedia.com/2026/11/09/property-tax-matters/23350/"
+        }
+      ],
+      "title": {
+        "tw": "兩年內的贈與併入遺產，對應稅款改由受贈人按比例負擔",
+        "cn": "两年内的赠与并入遗产，对应税款改由受赠人按比例负担",
+        "en": "Recipients of gifts made within two years now bear their share of estate tax"
+      },
+      "summary": {
+        "tw": "遺產及贈與稅法第 6 條修正已於 2026 年 9 月 11 日公布。繼承發生前兩年內贈與特定親屬的財產若併入遺產課稅，由受贈人依受贈財產的占比負擔稅款；即使拋棄繼承，或是媳婦、女婿等非繼承人，也同樣適用。",
+        "cn": "遗产及赠与税法第 6 条修正已于 2026 年 9 月 11 日公布。继承发生前两年内赠与特定亲属的财产若并入遗产课税，由受赠人依受赠财产的占比负担税款；即使放弃继承，或是儿媳、女婿等非继承人，也同样适用。",
+        "en": "An amendment to Article 6 of the Estate and Gift Tax Act was promulgated on 11 September 2026. When gifts to certain relatives within two years before death are added back to the estate, each recipient bears tax in proportion to what they received, even if they renounce the inheritance or are not heirs, such as a son- or daughter-in-law."
+      }
+    },
+    {
+      "id": "2026-11-05-us-exclusion-2027",
+      "date": "2026-11-05",
+      "region": "US",
+      "authority": {
+        "tw": "美國國稅局",
+        "cn": "美国国税局",
+        "en": "Internal Revenue Service"
+      },
+      "title": {
+        "tw": "美國 2027 年遺產稅免稅額 1,548 萬美元，非居民門檻仍是 6 萬美元",
+        "cn": "美国 2027 年遗产税免税额 1,548 万美元，非居民门槛仍是 6 万美元",
+        "en": "US 2027 estate exclusion is $15.48 million; the non-resident threshold stays at $60,000"
+      },
+      "summary": {
+        "tw": "2027 年每人基本免稅額由 1,500 萬調高為 1,548 萬美元，每位受贈人的年度贈與免稅額為 2 萬美元，贈與非公民配偶為 20 萬 1,000 美元。非美國公民、也不是美國居民的人，名下美國資產超過 6 萬美元就須申報遺產稅。",
+        "cn": "2027 年每人基本免税额由 1,500 万调高为 1,548 万美元，每位受赠人的年度赠与免税额为 2 万美元，赠与非公民配偶为 20 万 1,000 美元。非美国公民、也不是美国居民的人，名下美国资产超过 6 万美元就须申报遗产税。",
+        "en": "The basic exclusion rises from $15 million to $15.48 million for 2027. The annual gift exclusion is $20,000 per recipient, or $201,000 for a non-citizen spouse. For people who are neither US citizens nor US residents, an estate tax return is required once US-situated assets exceed $60,000."
+      },
+      "sources": [
+        {
+          "name": "IRS 新聞稿",
+          "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2027-taxpayers-continue-to-benefit-from-the-working-families-tax-cuts"
+        },
+        {
+          "name": "IRS：非居民遺產稅",
+          "url": "https://www.irs.gov/node/10433"
+        }
+      ]
+    },
+    {
+      "id": "2026-11-04-hk-carf-crs",
+      "date": "2026-11-04",
+      "region": "HK",
+      "authority": {
+        "tw": "香港特區政府",
+        "cn": "香港特区政府",
+        "en": "Hong Kong SAR Government"
+      },
+      "sources": [
+        {
+          "name": "香港政府新聞網",
+          "url": "https://www.news.gov.hk/eng/2026/11/20261104/20261104_181944_819.html"
+        }
+      ],
+      "title": {
+        "tw": "香港通過加密資產申報框架與新版共同申報準則",
+        "cn": "香港通过加密资产申报框架与新版共同申报准则",
+        "en": "Hong Kong passes crypto-asset reporting and the amended CRS"
+      },
+      "summary": {
+        "tw": "加密資產申報框架（CARF）2027 年在香港實施，2028 年起與夥伴稅務管轄區交換資料；修訂後的共同申報準則（CRS）2028 年生效，2029 年起自動交換金融帳戶資料。",
+        "cn": "加密资产申报框架（CARF）2027 年在香港实施，2028 年起与伙伴税务管辖区交换资料；修订后的共同申报准则（CRS）2028 年生效，2029 年起自动交换金融账户资料。",
+        "en": "The Crypto-Asset Reporting Framework takes effect in Hong Kong in 2027, with exchanges beginning in 2028. The amended Common Reporting Standard takes effect in 2028, with automatic exchange of financial account information from 2029."
+      }
+    }
+  ]
+}
