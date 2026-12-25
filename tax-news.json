@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-24",
+  "updatedAt": "2026-12-26",
   "items": [
+    {
+      "id": "2026-12-25-jp-tax-reform-outline",
+      "date": "2026-12-25",
+      "region": "JP",
+      "authority": {
+        "tw": "日本財務省",
+        "cn": "日本财务省",
+        "en": "Ministry of Finance, Japan"
+      },
+      "title": {
+        "tw": "日本 2027 年度稅改大綱：擬設新的事業承繼緩繳特例（大綱，尚待國會通過）",
+        "cn": "日本 2027 年度税改大纲：拟设新的企业传承缓缴特例（大纲，尚待国会通过）",
+        "en": "Japan's FY2027 tax outline proposes new business succession relief (pending Diet approval)"
+      },
+      "summary": {
+        "tw": "日本內閣 12 月 25 日通過令和 9 年度稅制改正大綱，內容尚待國會通過。大綱擬對 2028 年至 2037 年間取得、符合條件的非上市公司股票，讓最多三位接班人緩繳全額贈與稅或遺產稅，原則上須在 2032 年底前先提出承繼計畫。另擬自 2028 年起，把非居民全年薪資（含董監事報酬）超過 4,000 萬日圓部分的稅率由 20% 調高為 30%。",
+        "cn": "日本内阁 12 月 25 日通过令和 9 年度税制改正大纲，内容尚待国会通过。大纲拟对 2028 年至 2037 年间取得、符合条件的非上市公司股票，让最多三位接班人缓缴全额赠与税或遗产税，原则上须在 2032 年底前先提交传承计划。另拟自 2028 年起，把非居民全年工资薪金（含董事监事报酬）超过 4,000 万日元部分的税率由 20% 上调为 30%。",
+        "en": "Japan's Cabinet approved the FY2027 tax reform outline on 25 December; it still needs Diet approval. For qualifying unlisted shares acquired from 2028 to 2037, up to three successors could defer all gift or inheritance tax, with a succession plan generally due by the end of 2032. From 2028, the rate on non-residents' annual salary and directors' pay above ¥40 million would rise from 20% to 30%."
+      },
+      "sources": [
+        {
+          "name": "日本財務省：令和 9 年度稅制改正大綱（PDF）",
+          "url": "https://www.mof.go.jp/tax_policy/tax_reform/outline/fy2027/20261225taikou.pdf"
+        }
+      ]
+    },
     {
       "id": "2026-12-21-sg-crs-carf",
       "date": "2026-12-21",
