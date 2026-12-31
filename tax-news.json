@@ -1,6 +1,32 @@
 {
-  "updatedAt": "2026-12-26",
+  "updatedAt": "2027-01-01",
   "items": [
+    {
+      "id": "2026-12-29-tw-spouse-claim-deduction",
+      "date": "2026-12-29",
+      "region": "TW",
+      "authority": {
+        "tw": "財政部北區國稅局",
+        "cn": "财政部北区国税局",
+        "en": "National Taxation Bureau of the Northern Area"
+      },
+      "title": {
+        "tw": "繼承發生前兩年內贈與配偶的財產，可納入配偶剩餘財產差額分配請求權扣除額計算",
+        "cn": "继承发生前两年内赠与配偶的财产，可纳入配偶剩余财产差额分配请求权扣除额计算",
+        "en": "Spousal claim deduction now includes gifts to the spouse within two years"
+      },
+      "summary": {
+        "tw": "遺產及贈與稅法第 17 條之 1 修正已於 2026 年 9 月 11 日公布，繼承發生前兩年內贈與配偶的財產，改視為被繼承人的現存財產，納入配偶剩餘財產差額分配請求權扣除額的計算。北區國稅局舉例：遺產 4,000 萬元、兩年內曾贈與配偶 1,000 萬元、配偶自有 2,500 萬元，扣除額由 750 萬元提高為 1,250 萬元，但配偶依民法實際可請求的金額仍是 750 萬元。贈與其他繼承人及其配偶的財產不適用；列報扣除後，須在繳清或免稅證明書核發後 1 年內給付配偶，否則可能被補徵稅款。",
+        "cn": "遗产及赠与税法第 17 条之 1 修正已于 2026 年 9 月 11 日公布，继承发生前两年内赠与配偶的财产，改视为被继承人的现存财产，纳入配偶剩余财产差额分配请求权扣除额的计算。北区国税局举例：遗产 4,000 万元、两年内曾赠与配偶 1,000 万元、配偶自有财产 2,500 万元，扣除额由 750 万元提高为 1,250 万元，但配偶依民法实际可请求的金额仍是 750 万元。赠与其他继承人及其配偶的财产不适用；申报扣除后，须在完税或免税证明书核发后 1 年内支付给配偶，否则可能被补征税款。",
+        "en": "Under amended Article 17-1 of the Estate and Gift Tax Act (promulgated 11 Sep 2026), gifts to the surviving spouse within two years before death are counted when computing the deduction for the spouse's marital property claim. In the bureau's example, the deduction rises from NT$7.5m to NT$12.5m, while the spouse's actual claim stays NT$7.5m. It must be paid within one year of the tax certificate."
+      },
+      "sources": [
+        {
+          "name": "財政部北區國稅局新聞稿（2026-12-29）",
+          "url": "https://www.ntbna.gov.tw/singlehtml/374fe8c4b18e48c691a6806ac02b9984?cntId=79a34bd20bdd4dbdbe5817f6192ea6bd"
+        }
+      ]
+    },
     {
       "id": "2026-12-25-jp-tax-reform-outline",
       "date": "2026-12-25",
